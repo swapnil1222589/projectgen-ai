@@ -109,7 +109,7 @@ export default function App() {
   const [projects, setProjects] = useState([]);
   const [searchQuery, setSearchQuery] = useState('');
   
-  // Generation State
+  // Generation State 
   const [ideaInput, setIdeaInput] = useState('');
   const [currentProject, setCurrentProject] = useState(null);
 
