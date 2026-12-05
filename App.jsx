@@ -69,7 +69,7 @@ Respond ONLY in valid JSON:
   "demoVideoScript": "Script"
 }`;
 
-// --- UI Components ---
+// --- UI Components --- 
 
 const LoadingOverlay = ({ message }) => (
   <div className="fixed inset-0 bg-slate-900/80 backdrop-blur-md z-50 flex flex-col items-center justify-center text-white p-6 text-center">
