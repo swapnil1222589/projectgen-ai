@@ -98,7 +98,7 @@ const NavButton = ({ active, icon: Icon, label, onClick }) => (
   </button>
 );
 
-// --- Main App --- 
+// ---- Main App --- 
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('dashboard');
