@@ -21,7 +21,7 @@ import {
   X
 } from 'lucide-react';
 
-// Firebase Imports
+// Firebase Import
 import { initializeApp } from 'firebase/app';
 import { 
   getFirestore, 
