@@ -52,7 +52,7 @@ const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
 const appId = typeof __app_id !== 'undefined' ? __app_id : 'projectgen-ai-v1';
-const apiKey = ""; // API Key handled by environment
+const apiKey = ""; // API Key handled by environment 
 
 const SYSTEM_PROMPT = `You are a Senior AI Product Architect. Convert the user's project idea into a professional documentation package.
 Respond ONLY in valid JSON:
