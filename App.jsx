@@ -43,7 +43,7 @@ import {
  * PROJECTGEN AI - FULL STACK ARCHITECTURE
  * 1. UI: React + Tailwind CSS (SaaS Blue Gradient)
  * 2. AI: Gemini 2.5 Flash (Structured JSON)
- * 3. DB: Firebase Firestore (Cloud Storage)
+ * 3. DB: Firebase Firestore (Cloud Storage) 
  * 4. AUTH: Anonymous/Custom Session Persistence
  */
 
