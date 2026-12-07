@@ -9,7 +9,7 @@ Instead of staring at a blank README or wondering what features and technologies
 ## ✨ Features
 
 * 🤖 **AI Project Architect** — Generate a structured project plan from a simple idea.
-* 🧩 **Problem & Solution Definition** — Clearly describe the problem and proposed solution.
+* 🧩 **Problem & Solution Definition** — Clearly describe the problem and proposed solution. 
 * 🚀 **Feature Planning** — Generate complete features and a focused MVP feature set.
 * 🛠️ **Tech Stack Recommendation** — Get frontend, backend, database, and supporting tool suggestions.
 * 📘 **README Generator** — Automatically create GitHub-ready Markdown documentation.
