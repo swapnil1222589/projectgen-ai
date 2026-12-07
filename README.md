@@ -4,7 +4,7 @@
 
 ProjectGen AI is a developer-first web application that helps you move from **idea → architecture → MVP → documentation → career-ready project content** in seconds.
 
-Instead of staring at a blank README or wondering what features and technologies your project needs, describe your idea and let the AI generate a structured project roadmap.
+Instead of staring at a blank README or wondering what features and technologies your project needs, describe your idea and let the AI generate a structured project roadmap. 
 
 ## ✨ Features
 
