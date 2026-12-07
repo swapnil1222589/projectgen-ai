@@ -16,7 +16,7 @@ Instead of staring at a blank README or wondering what features and technologies
 * 💼 **Resume Description Generator** — Turn project work into professional, resume-friendly bullets.
 * 🎤 **Elevator Pitch** — Generate a concise project pitch.
 * 🎬 **Demo Video Script** — Create a script for presenting your project.
-* ☁️ **Cloud Project History** — Save generated projects to Firebase Firestore.
+* ☁️ **Cloud Project History** — Save generated projects to Firebase Firestore. 
 * 🔍 **Search Project History** — Quickly find saved roadmaps.
 * 📥 **JSON Export** — Download generated project documentation as a JSON file.
 * 📋 **One-Click Copy** — Copy README and resume content instantly.
