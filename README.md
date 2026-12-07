@@ -1,4 +1,4 @@
-# 🚀 ProjectGen AI
+# 🚀 ProjectGen AI 
 
 > Turn a rough project idea into a complete development-ready documentation package with AI.
 
